@@ -152,7 +152,7 @@ Skriv ner namnet på 3-5 program du använder regelbundet. Försök sedan hitta 
 
 Ett spel som jag vet brukar ha oerhört utförliga release notes är ett spel som heter Factorio: https://wiki.factorio.com/Version_history - det finns även ofta youtube-videor som pratar om alla ändringar i detalj med bilder från spelet, före och efter ändringen.
 
-#Vad är 127.0.0.1? Vad är 8080?
+# Vad är 127.0.0.1? Vad är 8080?
 Det här är en mycket ytlig beskrivning.
 
 IP-adresser
